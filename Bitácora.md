@@ -30,31 +30,29 @@
 
 ## 8 de Octubre
 * Se montó el broker mosquitto con el protocolo MQTT en Docker. Se intentó con el siguiente código:
- * mosquitto.conf
- * persistence true
- * persistence_location _/mosquitto/data/_
- * log_dest file _/mosquitto/log/mosquitto.log_
+  - mosquitto.conf
+  - persistence true
+  - persistence_location _/mosquitto/data/_
+  - log_dest file _/mosquitto/log/mosquitto.log_
 
 * No se logró establecer una conexión, entonces se probó una configuración diferente:
-
- * allow_anonymous true
- * listener 1883
- * persistence true
- * persistence_location _/mosquitto/data/_
- * log_dest file _/mosquitto/log/mosquitto.log_
+  - allow_anonymous true
+  - listener 1883
+  - persistence true
+  - persistence_location _/mosquitto/data/_
+  - log_dest file _/mosquitto/log/mosquitto.log_
 
 * Se comprobó la comunicación con dos clientes: MQTT Explorer en una computadora y con MQTT Client en un teléfono móvil.
 * Se levantó un access point con la computadora.
 
 ## 10 de Octubre
 * Se investigó sobre Kafka 
-https://www.baeldung.com/ops/kafka-docker-setup
-https://developer.confluent.io/quickstart/kafka-docker/
-https://towardsdatascience.com/how-to-install-apache-kafka-using-docker-the-easy-way-4ceb00817d8b
+ - https://www.baeldung.com/ops/kafka-docker-setup
+ - https://developer.confluent.io/quickstart/kafka-docker/
+ - https://towardsdatascience.com/how-to-install-apache-kafka-using-docker-the-easy-way-4ceb00817d8b
 
 ## 13 de Octubre
 * Entrega del primer informe de avance
 
 ## 24 de Octubre
 * Se llevó la implementación del circuito de alimentación en placa perforada de 5x5
-
