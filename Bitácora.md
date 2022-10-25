@@ -47,9 +47,9 @@
 
 ## 10 de Octubre
 * Se investigó sobre Kafka 
- - https://www.baeldung.com/ops/kafka-docker-setup
- - https://developer.confluent.io/quickstart/kafka-docker/
- - https://towardsdatascience.com/how-to-install-apache-kafka-using-docker-the-easy-way-4ceb00817d8b
+  - https://www.baeldung.com/ops/kafka-docker-setup
+  - https://developer.confluent.io/quickstart/kafka-docker/
+  - https://towardsdatascience.com/how-to-install-apache-kafka-using-docker-the-easy-way-4ceb00817d8b
 
 ## 13 de Octubre
 * Entrega del primer informe de avance
