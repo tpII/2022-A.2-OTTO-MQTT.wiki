@@ -61,6 +61,4 @@
 * Añadir soporte para nodemcu en IDE Arduino (https://create.arduino.cc/projecthub/electropeak/getting-started-w-nodemcu-esp8266-on-arduino-ide-28184f)
 * Se configuro el ancho minimo y maximo de pulso para la libreria Servo.h (mediante experimentación se determinó el rango (500-2400)
 * Se alinearon los servos y las partes del robot para que 90 grados sea la posición 0
-![image](https://user-images.githubusercontent.com/67167458/199071936-75d5a7e2-d40e-4585-bf39-aca7da6787b6.png)
-
-![image](https://user-images.githubusercontent.com/67167458/199071917-67d97df1-3b2f-4a34-aa71-914fd6fc412d.png)
+* Se creo un docker-compose que levanta un servidor web flask y el broker mosquitto
