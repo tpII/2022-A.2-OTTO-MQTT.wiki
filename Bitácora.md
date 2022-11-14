@@ -62,3 +62,12 @@
 * Se configuro el ancho minimo y maximo de pulso para la libreria Servo.h (mediante experimentación se determinó el rango (500-2400)
 * Se alinearon los servos y las partes del robot para que 90 grados sea la posición 0
 * Se creo un docker-compose que levanta un servidor web flask y el broker mosquitto
+
+## 14 de Noviembre
+* Configuración del broker mosquitto para el uso de autenticación usuario/contraseña:
+### Configuración por defecto
+* Usuario: Otto
+* Password: DefaultOtto
+
+* Usuario: Flask
+* Password: DefaultFlask
