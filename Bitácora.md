@@ -64,10 +64,10 @@
 * Se creo un docker-compose que levanta un servidor web flask y el broker mosquitto
 
 ## 14 de Noviembre
-* Configuración del broker mosquitto para el uso de autenticación usuario/contraseña:
-### Configuración por defecto
-* Usuario: Otto
-* Password: DefaultOtto
-
-* Usuario: Flask
-* Password: DefaultFlask
+* Configuración del broker mosquitto para el uso de autenticación usuario/contraseña [(fuente)](https://mosquitto.org/documentation/authentication-methods/#password-files)
+<table>
+<tr><td>User</td><td>Password</td></tr>
+<tr><td>Flask</td><td>DefaultFlask</td></tr>
+<tr><td>Otto</td><td>DefaultOtto</td></tr>
+</table>
+* Se añadió a la aplicación de flask el cliente MQTT (usando la librería paho-mqtt) [(Fuente consultada)](https://stackoverflow.com/questions/30899484/python-flask-calling-functions-using-buttons#answer-30900608)
