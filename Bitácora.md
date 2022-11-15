@@ -70,4 +70,5 @@
 <tr><td>Flask</td><td>DefaultFlask</td></tr>
 <tr><td>Otto</td><td>DefaultOtto</td></tr>
 </table>
+
 * Se añadió a la aplicación de flask el cliente MQTT (usando la librería paho-mqtt) [(Fuente consultada)](https://stackoverflow.com/questions/30899484/python-flask-calling-functions-using-buttons#answer-30900608)
