@@ -64,7 +64,7 @@
 * Se creo un docker-compose que levanta un servidor web flask y el broker mosquitto
 
 ## 14 de Noviembre
-* Configuración del broker mosquitto para el uso de autenticación usuario/contraseña [(fuente)](https://mosquitto.org/documentation/authentication-methods/#password-files)
+* Configuración del broker mosquitto para el uso de autenticación usuario/contraseña [(Fuente consultada)](https://mosquitto.org/documentation/authentication-methods/#password-files)
 <table>
 <tr><td>User</td><td>Password</td></tr>
 <tr><td>Flask</td><td>DefaultFlask</td></tr>
@@ -72,3 +72,7 @@
 </table>
 
 * Se añadió a la aplicación de flask el cliente MQTT (usando la librería paho-mqtt) [(Fuente consultada)](https://stackoverflow.com/questions/30899484/python-flask-calling-functions-using-buttons#answer-30900608)
+
+## 16 de Noviembre
+* Se añadió un broker Kafka virtualizado en Docker [Fuente consultada](https://developer.confluent.io/quickstart/kafka-docker/)
+* Se añadió un cliente kafka en la aplicación Flask
