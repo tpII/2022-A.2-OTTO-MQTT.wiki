@@ -75,4 +75,7 @@
 
 ## 16 de Noviembre
 * Se añadió un broker Kafka virtualizado en Docker [Fuente consultada](https://developer.confluent.io/quickstart/kafka-docker/)
-* Se utilizó kafka-python para el cliente kafka del servidor flask. Fue necesario modificar la imagen del servidor para utilizar la versión más reciente de python
+* Se utilizó kafka-python para el cliente kafka del servidor flask. Fue necesario modificar la imagen del servidor para utilizar la versión más reciente de python [Fuente consultada](https://kafka-python.readthedocs.io/en/master/)
+
+## 6 de Diciembre
+* No podemos lograr que el servidor web se comunique con el broker kafka, parece que el problema esta en la instalación del broker local. Para descartar estos problemas y para poder probar el cliente kafka, utilizamos un broker de kafka gratuito en la nube. (Cloud Karafka)
