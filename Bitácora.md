@@ -79,4 +79,4 @@
 
 ## 6 de Diciembre
 * No podemos lograr que el servidor web se comunique con el broker kafka, parece que el problema esta en la instalación del broker local. Para descartar estos problemas y para poder probar el cliente kafka, utilizamos un broker de kafka gratuito en la nube. (Cloud Karafka)
-* Seguimos teniendo problemas con el cliente de la libreria kafka_python, nos pasamos a la version de python 3.9 y utilizamos ahora la libreria confluent_kafka, basandonos en el ejemplo de producer sugerido por el servicio de CloudKarafka (https://github.com/CloudKarafka/python-kafka-example)
+* Seguimos teniendo problemas con el cliente de la libreria kafka_python, nos pasamos a la version de python 3.9 [Segun sugiere esta respuesta] (https://stackoverflow.com/a/72515120/12369320) y utilizamos ahora la libreria confluent_kafka, basandonos en el ejemplo de producer sugerido por el servicio de CloudKarafka (https://github.com/CloudKarafka/python-kafka-example)
