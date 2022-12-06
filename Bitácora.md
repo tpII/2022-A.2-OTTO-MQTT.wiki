@@ -75,4 +75,4 @@
 
 ## 16 de Noviembre
 * Se añadió un broker Kafka virtualizado en Docker [Fuente consultada](https://developer.confluent.io/quickstart/kafka-docker/)
-* Se añadió un cliente kafka en la aplicación Flask
+* Se utilizó kafka-python para el cliente kafka del servidor flask. Fue necesario modificar la imagen del servidor para utilizar la versión más reciente de python
