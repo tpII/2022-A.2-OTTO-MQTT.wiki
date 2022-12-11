@@ -77,8 +77,20 @@
 * Se añadió un broker Kafka virtualizado en Docker [Fuente consultada](https://developer.confluent.io/quickstart/kafka-docker/)
 * Se utilizó kafka-python para el cliente kafka del servidor flask. Fue necesario modificar la imagen del servidor para utilizar la versión más reciente de python [Fuente consultada](https://kafka-python.readthedocs.io/en/master/)
 
+## 24 de Noviembre
+* Se comenzó la implementación de la vista de la pagina web.
+* Se investigó las posibles variantes para cambiar de tipo de comunicación (de Mosquitto a Kafka y viceversa) desde la pagina web.
+
+## 30 de Noviembre
+* Finalización de la vista de la pagina web.
+* Finalización de la pagina web en cuanto a la comunicación con el broker Mosquitto, la pagina logra enviar mensajes de cada movimiento y el broker los escucha.
+
 ## 6 de Diciembre
 * No podemos lograr que el servidor web se comunique con el broker kafka, parece que el problema esta en la instalación del broker local. Para descartar estos problemas y para poder probar el cliente kafka, utilizamos un broker de kafka gratuito en la nube. (Cloud Karafka)
 * Seguimos teniendo problemas con el cliente de la libreria kafka_python, nos pasamos a la version de python 3.9 [Segun sugiere esta respuesta] (https://stackoverflow.com/a/72515120/12369320) para usar la libreria confluent_kafka, basandonos en el ejemplo de producer sugerido por el servicio de CloudKarafka (https://github.com/CloudKarafka/python-kafka-example)
 * Se logro que el servidor produzca mensajes para el broker. Lo siguiente es trabajar para lograr hostear el broker kafka de manera local.
 * Se incorporó el uso de un archivo para almacenar variables de entorno con información sensible tales como contraseñas y nombres de usuario [Segun lo sugerido en esta respuesta](https://stackoverflow.com/a/22652670/12369320)
+
+## 7 de Noviembre
+* Se implementa el uso de secret_key para asegurar el programa, pudiendo utilizar mensajes flash de python flask.
+  - app.secret_key = 'super secret key'
