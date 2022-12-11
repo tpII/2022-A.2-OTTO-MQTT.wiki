@@ -105,4 +105,5 @@
 * Se implementa el uso de secret_key para asegurar el programa, pudiendo utilizar mensajes flash de python flask.
   - app.secret_key = 'super secret key'
 * Se realiza un vector de funciones, para llamar a la funcion de cada movimiento con el mensaje recibido por mqtt
+* Se logro levantar el contenedor de kafka de forma local y se comprobo que la comunicacion entre el servidor flask y el broker funciona correctamente
 
