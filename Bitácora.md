@@ -77,9 +77,18 @@
 * Se añadió un broker Kafka virtualizado en Docker [Fuente consultada](https://developer.confluent.io/quickstart/kafka-docker/)
 * Se utilizó kafka-python para el cliente kafka del servidor flask. Fue necesario modificar la imagen del servidor para utilizar la versión más reciente de python [Fuente consultada](https://kafka-python.readthedocs.io/en/master/)
 
+## 20 de Noviembre
+* Se implementan movimientos basicos del otto, como caminar.
+* Posicionando los servos directamente los movimientos son poco fluidos y bruscos
+
 ## 24 de Noviembre
 * Se comenzó la implementación de la vista de la pagina web.
 * Se investigó las posibles variantes para cambiar de tipo de comunicación (de Mosquitto a Kafka y viceversa) desde la pagina web.
+* Se implementa un oscilador con retardos para los movimientos y una funciones senoidal para los movimientos que oscilan entre valores iguales
+
+## 28 de Noviembre
+* Se completo la lista de movimientos
+* Se agrega el ultrasonido para movimientos con deteccion de obstaculos
 
 ## 30 de Noviembre
 * Finalización de la vista de la pagina web.
@@ -95,4 +104,5 @@
 ## 7 de Diciembre
 * Se implementa el uso de secret_key para asegurar el programa, pudiendo utilizar mensajes flash de python flask.
   - app.secret_key = 'super secret key'
+* Se realiza un vector de funciones, para llamar a la funcion de cada movimiento con el mensaje recibido por mqtt
 
