@@ -96,7 +96,3 @@
 * Se implementa el uso de secret_key para asegurar el programa, pudiendo utilizar mensajes flash de python flask.
   - app.secret_key = 'super secret key'
 
-## 8 de Diciembre
-* Se implementan los mensajes con el broker kafka.
-* Se creó el topico en el broker kafka para recibir los mensajes desde la pagina web.
-  - kafka-topics --bootstrap-server kafka-broker:9092 --create --topic otto
