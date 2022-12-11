@@ -83,7 +83,8 @@
 
 ## 30 de Noviembre
 * Finalización de la vista de la pagina web.
-* Finalización de la pagina web en cuanto a la comunicación con el broker Mosquitto, la pagina logra enviar mensajes de cada movimiento y el broker los escucha.
+* Finalización de la pagina web en cuanto a la comunicación con el broker Mosquitto, la pagina logra enviar mensajes de cada movimiento y el broker los escucha. Para recibir los mensajes desde el broker mosquitto:
+  - mosquitto_sub -h localhost -t test -u Otto -P DefaultOtto
 
 ## 6 de Diciembre
 * No podemos lograr que el servidor web se comunique con el broker kafka, parece que el problema esta en la instalación del broker local. Para descartar estos problemas y para poder probar el cliente kafka, utilizamos un broker de kafka gratuito en la nube. (Cloud Karafka)
@@ -91,6 +92,11 @@
 * Se logro que el servidor produzca mensajes para el broker. Lo siguiente es trabajar para lograr hostear el broker kafka de manera local.
 * Se incorporó el uso de un archivo para almacenar variables de entorno con información sensible tales como contraseñas y nombres de usuario [Segun lo sugerido en esta respuesta](https://stackoverflow.com/a/22652670/12369320)
 
-## 7 de Noviembre
+## 7 de Diciembre
 * Se implementa el uso de secret_key para asegurar el programa, pudiendo utilizar mensajes flash de python flask.
   - app.secret_key = 'super secret key'
+
+## 8 de Diciembre
+* Se implementan los mensajes con el broker kafka.
+* Se creó el topico en el broker kafka para recibir los mensajes desde la pagina web.
+  - kafka-topics --bootstrap-server kafka-broker:9092 --create --topic otto
