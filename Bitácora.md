@@ -107,3 +107,7 @@
 * Se realiza un vector de funciones, para llamar a la funcion de cada movimiento con el mensaje recibido por mqtt
 * Se logro levantar el contenedor de kafka de forma local y se comprobo que la comunicacion entre el servidor flask y el broker funciona correctamente
 
+## 12 de Diciembre
+* Desarrollo del proxy mqtt en python, que corre en un contenedor de docker.
+* Desarrollo de scripts para la medición de *round-trip time*
+
